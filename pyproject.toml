@@ -1,0 +1,12 @@
+[project]
+name = "options-volatility-dashboard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ibapi>=9.81.1.post1",
+    "matplotlib>=3.10.8",
+    "pandas>=2.3.3",
+    "scipy>=1.17.0",
+]
